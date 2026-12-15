@@ -3,7 +3,7 @@
 
 package:
   name: r-dslabs
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3aae49b9d3a0ccff896224518f6c5adb785f9270b1586fb9165b909b6698eadd
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
